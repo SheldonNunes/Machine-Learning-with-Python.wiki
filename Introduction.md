@@ -12,7 +12,7 @@ These algorithms are only provided with input data. This is often used when the 
 For each of these algorithms it is important to have a representation of your input data that a computer can understand.
 It is best to consider your data like a table. Each data point that you want to reason about is a row and each property that describes that data point is a column.
 
-|                 | Name         | Weight Feature | Height Feature |
+|                 | Name         | Weight         | Height         |
 | --------------- | -----------  | -------------- | -------------- |
 | Data Point #1   | John Doe     | 75kg           | 130cm          |
 | Data Point #2   | Mary Jane    | 65kg           | 160cm          |
