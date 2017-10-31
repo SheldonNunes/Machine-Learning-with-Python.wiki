@@ -12,4 +12,6 @@ The goal for regression is to predict a continuous number (non-discrete). An exa
 ## Generalization, Overfitting and Underfitting
 And supervise learning we want to build a model that can make accurate predictions on new unseen data. If the model is able to do this we say it is able to generalise from the training set for test set. Sometimes our predictions can be compromised by the quality of our data/models. 
 
+## K-Nearest Neighbors
+The K-Nearest Neighbors (k-NN) algorithm is considered one of the simplest machine learning algorithm. Once the training and test datasets have been stored the algorithm makes a prediction for a new data point, the algorithm finds the closest data points in the training dataset - it's "nearest neighbors"
 
