@@ -22,7 +22,7 @@ _Example of table structure for data points and features_
 ## The right data
 An understanding of the problem space and the data you are working with is key. It is important that the dates that you are collecting is of a format that will help you solve the problem you are trying to solve.
 
-
+![Iris DataSet Plot](https://raw.githubusercontent.com/SheldonNunes/Machine-Learning-with-Python/master/Introduction/Classifying%20iris%20species/IrisDatasetPlot.jpg)
 
 _This image shows a graph of the petal data. This data is well separated and the algorithm should be able to use our features to identify the data points_
 
