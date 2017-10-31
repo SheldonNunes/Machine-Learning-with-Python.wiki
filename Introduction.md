@@ -1,21 +1,21 @@
 Machine learning is about extracting knowledge from data. It is a research field at the intersection of statistics, artificial intelligence, and computer science. By using related pieces of information, a machine learning algorithm is capable of finding the influences these pieces of information have on a particular classification. A good example of this is a spam filter which determines whether an email item is spam based on characteristics of the email such as the sender, content, number of recipients and subject header.
 
 ## Types of machine learning algorithms
-There are two types of machine learning algorithms supervise learning and unsupervised learning machine algorithms:
+There are two types of machine learning algorithms:
 
-1. Supervised algorithms
+### 1. Supervised algorithms
 This algorithm uses pre-known results to help teach and help classify new data it receives. These algorithms are easier to create but it can be difficult to classify some data before using this algorithm.
 
-2. Unsupervised algorithms
+### 2. Unsupervised algorithms
 These algorithms are only provided with input data. This is often used when the classification of certain data is not known. For example classifying different customers into groups of similar preferences could have a multitude of different groups that can't be classified beforehand.
 
 For each of these algorithms it is important to have a representation of your input data that a computer can understand.
 It is best to consider your data like a table. Each data point that you want to reason about is a row and each property that describes that data point is a column.
 
-| Data Points | Weight Feature | Height Feature |
-| ----------- | -------------- | -------------- |
-| John Doe    | 75kg           | 130cm          |
-| Mary Jane   | 65kg           | 160cm          |
+|                 | Name         | Weight Feature | Height Feature |
+| --------------- | -----------  | -------------- | -------------- |
+| Data Point #1   | John Doe     | 75kg           | 130cm          |
+| Data Point #2   | Mary Jane    | 65kg           | 160cm          |
 
 _Example of table structure for data points and features_
 
