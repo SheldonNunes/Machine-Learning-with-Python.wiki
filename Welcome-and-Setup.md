@@ -19,9 +19,9 @@ To set up your computer with the necessary requirements for these exercises you 
 
 If you navigate to [this link](https://www.python.org/downloads/) you will be able to download the latest version of Python.
 
-Once downloaded you will need to run the installer (make sure you run it in administrator mode.
+Once downloaded you will need to run the installer (make sure you run it in administrator mode if in windows).
 
-To verify that Python has successfully installed open command prompt and enter py (if using windows) or open a terminal and enter python3. From this window if you type print('Hello World') you should get a line displaying that text.
+To verify that Python has successfully installed open command prompt and enter py (if using windows) or open a terminal and enter python3 (MacOS). From this window if you type print('Hello World') you should get a line displaying that text.
 
 ## Installing Python Packages
 
