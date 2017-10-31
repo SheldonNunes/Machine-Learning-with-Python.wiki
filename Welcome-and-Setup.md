@@ -27,14 +27,14 @@ To verify that Python has successfully installed open command prompt and enter p
 
 Now that python is installed we need to install the packages. 
 
-Window:
+### Windows:
 Open a new command prompt and run the following command:
 
   `py -m pip install requests`
 
 Where requests is the name of the desired package/library. Run this command for all of the libraries mentioned above
 
-Mac:
+### Mac:
 Open a new terminal program and run the following command:
 
   `pip3 install requests`
