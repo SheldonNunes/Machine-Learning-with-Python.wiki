@@ -12,6 +12,39 @@ The goal for regression is to predict a continuous number (non-discrete). An exa
 ## Generalization, Overfitting and Underfitting
 And supervise learning we want to build a model that can make accurate predictions on new unseen data. If the model is able to do this we say it is able to generalise from the training set for test set. Sometimes our predictions can be compromised by the quality of our data/models. 
 
+In statistics, a fit refers to how well you approximate a target function.
+
+This is good terminology to use in machine learning, because supervised machine learning algorithms seek to approximate the unknown underlying mapping function for the output variables given the input variables.
+
+Statistics often describe the goodness of fit which refers to measures used to estimate how well the approximation of the function matches the target function.
+
+Some of these methods are useful in machine learning (e.g. calculating the residual errors), but some of these techniques assume we know the form of the target function we are approximating, which is not the case in machine learning.
+
+Overfitting refers to a model that models the training data too well.
+
+Overfitting happens when a model learns the detail and noise in the training data to the extent that it negatively impacts the performance of the model on new data. This means that the noise or random fluctuations in the training data is picked up and learned as concepts by the model. The problem is that these concepts do not apply to new data and negatively impact the models ability to generalize.
+
+Underfitting refers to a model that can neither model the training data nor generalize to new data.
+
+An underfit machine learning model is not a suitable model and will be obvious as it will have poor performance on the training data.
+
+A Good Fit in Machine Learning
+
+Ideally, you want to select a model at the sweet spot between underfitting and overfitting.
+
+This is the goal, but is very difficult to do in practice.
+
+To understand this goal, we can look at the performance of a machine learning algorithm over time as it is learning a training data. We can plot both the skill on the training data and the skill on a test dataset we have held back from the training process.
+
+Over time, as the algorithm learns, the error for the model on the training data goes down and so does the error on the test dataset. If we train for too long, the performance on the training dataset may continue to decrease because the model is overfitting and learning the irrelevant detail and noise in the training dataset. At the same time the error for the test set starts to rise again as the model’s ability to generalize decreases.
+
+The sweet spot is the point just before the error on the test dataset starts to increase where the model has good skill on both the training dataset and the unseen test dataset.
+
+There are two additional techniques you can use to help find the sweet spot in practice: resampling methods and a validation dataset.
+
+Overfitting: Good performance on the training data, poor generliazation to other data.
+Underfitting: Poor performance on the training data and poor generalization to other data
+
 ## K-Nearest Neighbors
 The K-Nearest Neighbors (k-NN) algorithm is considered one of the simplest machine learning algorithm. Once the training and test datasets have been stored the algorithm makes a prediction for a new data point, the algorithm finds the closest data points in the training dataset - it's "nearest neighbors"
 
