@@ -47,7 +47,7 @@ There are two additional techniques you can use to help find the sweet spot in p
 Overfitting: Good performance on the training data, poor generliazation to other data.
 Underfitting: Poor performance on the training data and poor generalization to other data
 
-## K-Nearest Neighbors
+# K-Nearest Neighbors
 The K-Nearest Neighbors (k-NN) algorithm is considered one of the simplest machine learning algorithm. Once the training and test datasets have been stored the algorithm makes a prediction for a new data point, the algorithm finds the closest data points in the training dataset - it's "nearest neighbors"
 
 ![](https://upload.wikimedia.org/wikipedia/commons/e/e7/KnnClassification.svg)
@@ -74,7 +74,17 @@ One of the strengths of k-NN is that the model is very easy to understand and of
 While the nearest k-neighbors algoruthm is easy to understand, it is not often used in practice, due to prediction being slow and its inability to handle many features. The method we discuss next has neither of these drawbacks.
 
 # Linear Models
+Linear models are a class of models used in wide practise. They make predictions using linear function of the input features.
 
+The way we perform predictions using this model is by assigning a weighting to each feature and an overall offset. The general prediction formula for linear model for a single feature is as follows:
+y = w[0] * x[0] + b
+
+y: prediction
+w: weighting
+x: feature
+b: offset
+
+This would be 
 
 
 
