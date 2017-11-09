@@ -69,6 +69,11 @@ This same process can be run on the KNeighbors Regression which behaves the same
 IMAGE KNEIGHBORS REGRESSION
 
 ## Strengths and Weaknesses of KNeighbors
+One of the strengths of k-NN is that the model is very easy to understand and often gives reasonable performance without a lot of adjustments. Using this algorithm is a good baseline method to try before considering more advanced techniques. Building the nearest neighbors model is usually very fast, but when your training set is very large predictions can be slow. This approach often does not perform well on datasets with many features (hundreds or more), and it does particularly badly with datasets where most features are 0 most of the time (sparse datasets).
+
+While the nearest k-neighbors algoruthm is easy to understand, it is not often used in practice, due to prediction being slow and its inability to handle many features. The method we discuss next has neither of these drawbacks.
+
+# Linear Models
 
 
 
