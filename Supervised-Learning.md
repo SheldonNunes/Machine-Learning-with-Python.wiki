@@ -53,3 +53,25 @@ The K-Nearest Neighbors (k-NN) algorithm is considered one of the simplest machi
 ![](https://upload.wikimedia.org/wikipedia/commons/e/e7/KnnClassification.svg)
 
 _Example of k-NN classification. The test sample (green circle) should be classified either to the first class of blue squares or to the second class of red triangles. If k = 3 (solid line circle) it is assigned to the second class because there are 2 triangles and only 1 square inside the inner circle. If k = 5 (dashed line circle) it is assigned to the first class (3 squares vs. 2 triangles inside the outer circle)._
+
+There are two primary properties that influence the KNeighbors Algorithm. The first is changing the number of neighbors we are measuring against. As we increase the number of neighbors we decrease the complexity of our model. The image below shows how changing the number of neighbors affects the decision of our algorithm. The other property is the way we measure the distance between the various data points. The most commonly used method is the euclidean distance which is the ordinary straight line distance between the two data points.
+
+![KNeighbors Animated](https://raw.githubusercontent.com/SheldonNunes/Machine-Learning-with-Python/master/Wiki%20Resources/Supervised/KNeighbors_Animated.gif)
+
+The next image displays the decision boundaries for the various numbers of neighbors:
+
+![Decision Boundaries](https://raw.githubusercontent.com/SheldonNunes/Machine-Learning-with-Python/master/Wiki%20Resources/Supervised/KNeighbors_Boundaries.png)
+
+As the number of neighbors increases our model is simplified resulting in smoother boundaries between the two classifications
+
+This same process can be run on the KNeighbors Regression which behaves the same as previosuly but for non-discrete results.
+
+IMAGE KNEIGHBORS REGRESSION
+
+## Strengths and Weaknesses of KNeighbors
+
+
+
+
+
+
