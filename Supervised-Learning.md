@@ -2,12 +2,12 @@
 _Quoted from Introduction to machine learning in Python_
 
 ## Classification and Regression
-There are two issues that occur with supervised machine learning problems
+There are two different types of problem spaces that machine learning problems solve:
 ### 1. Classification
 Classification is the grouping that we place a result in. Formally this is referred to as a _class label_. Classification can either be a binary classification which behaves simlarly to yes/no questions. The other is a multiclass classification which can group into multiple classes (like the iris species from the introduction).
 
 ### 2. Regression
-The goal for regression is to predict a continuous number (non-discrete). An example of this is shown in the introduction in using features from music to determine how many likes/listens it will have.
+The goal for regression is to predict a continuous number (non-discrete). An example of this is shown in the introduction exercise which uses features from music to determine how many likes/listens it will have rather than a genre of music (this would be a classification).
 
 ## Generalization, Overfitting and Underfitting
 And supervise learning we want to build a model that can make accurate predictions on new unseen data. If the model is able to do this we say it is able to generalise from the training set for test set. Sometimes our predictions can be compromised by the quality of our data/models. 
