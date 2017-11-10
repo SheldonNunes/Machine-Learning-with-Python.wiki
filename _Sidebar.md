@@ -1,0 +1,13 @@
+1. [Welcome & Setup](https://github.com/SheldonNunes/Machine-Learning-with-Python/wiki/Welcome-and-Setup)
+    * [Setting up the environment](https://github.com/SheldonNunes/Machine-Learning-with-Python/wiki/Welcome-and-Setup#setting-up-the-environment)
+    * [Installing Python](https://github.com/SheldonNunes/Machine-Learning-with-Python/wiki/Welcome-and-Setup#installing-python)
+2. [Introduction](https://github.com/SheldonNunes/Machine-Learning-with-Python/wiki/Introduction)
+    * [Types of machine learning algorithms](https://github.com/SheldonNunes/Machine-Learning-with-Python/wiki/Introduction#types-of-machine-learning-algorithms)
+    * [Classifying Iris Species](https://github.com/SheldonNunes/Machine-Learning-with-Python/wiki/Introduction#a-first-application-classifying-iris-species)
+    * [Training and Testing Data](https://github.com/SheldonNunes/Machine-Learning-with-Python/wiki/Introduction#training-and-testing-data)
+3. [Supervised Learning](https://github.com/SheldonNunes/Machine-Learning-with-Python/wiki/Supervised-Learning)
+    * [Classification & Regression](https://github.com/SheldonNunes/Machine-Learning-with-Python/wiki/Supervised-Learning#classification-and-regression)
+    * [Generalization, Overfitting and Underfitting](https://github.com/SheldonNunes/Machine-Learning-with-Python/wiki/Supervised-Learning#generalization-overfitting-and-underfitting)
+    * [K-Nearest Neighbors](https://github.com/SheldonNunes/Machine-Learning-with-Python/wiki/Supervised-Learning#k-nearest-neighbors)
+    * [Linear Models](https://github.com/SheldonNunes/Machine-Learning-with-Python/wiki/Supervised-Learning#linear-models)
+
