@@ -20,15 +20,15 @@ Statistics often describe the goodness of fit which refers to measures used to e
 
 Some of these methods are useful in machine learning (e.g. calculating the residual errors), but some of these techniques assume we know the form of the target function we are approximating, which is not the case in machine learning.
 
-Overfitting refers to a model that models the training data too well.
+### Overfitting refers to a model that models the training data too well.
 
 Overfitting happens when a model learns the detail and noise in the training data to the extent that it negatively impacts the performance of the model on new data. This means that the noise or random fluctuations in the training data is picked up and learned as concepts by the model. The problem is that these concepts do not apply to new data and negatively impact the models ability to generalize.
 
-Underfitting refers to a model that can neither model the training data nor generalize to new data.
+### Underfitting refers to a model that can neither model the training data nor generalize to new data.
 
 An underfit machine learning model is not a suitable model and will be obvious as it will have poor performance on the training data.
 
-A Good Fit in Machine Learning
+## A Good Fit in Machine Learning
 
 Ideally, you want to select a model at the sweet spot between underfitting and overfitting.
 
