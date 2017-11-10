@@ -77,6 +77,7 @@ While the nearest k-neighbors algoruthm is easy to understand, it is not often u
 Linear models are a class of models used in wide practise. They make predictions using linear function of the input features.
 
 The way we perform predictions using this model is by assigning a weighting to each feature and an overall offset. The general prediction formula for linear model for a single feature is as follows:
+
 y = w[0] * x[0] + b
 
 y: prediction
@@ -84,7 +85,7 @@ w: weighting
 x: feature
 b: offset
 
-This would be 
+
 
 
 
