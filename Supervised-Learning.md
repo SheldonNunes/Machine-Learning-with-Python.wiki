@@ -85,8 +85,11 @@ The way we perform predictions using this model is by assigning a weighting to e
 `y = w[0] . x[0] + b`
 
 y: prediction
+
 w: weighting
+
 x: feature
+
 b: offset
 
 ## Linear Regression (Ordinary Least Squares)
