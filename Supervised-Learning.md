@@ -78,11 +78,11 @@ Linear models are a class of models used in wide practise. They make predictions
 
 There are a large number of ML models available. Amazon ML learns one type of ML model: linear models. The term linear model implies that the model is specified as a linear combination of features. Based on training data, the learning process computes one weight for each feature to form a model that can predict or estimate the target value. For example, if your target is the amount of insurance a customer will purchase and your variables are age and income, a simple linear model would be the following:
 
-Estimated target = 0.2 + 5*age + 0.0003*income
+`Estimated target = 0.2 + 5.age + 0.0003.income`
 
 The way we perform predictions using this model is by assigning a weighting to each feature and an overall offset. The general prediction formula for linear model for a single feature is as follows:
 
-y = w[0] * x[0] + b
+`y = w[0] . x[0] + b`
 
 y: prediction
 w: weighting
