@@ -62,7 +62,7 @@ The next image displays the decision boundaries for the various numbers of neigh
 
 ![Decision Boundaries](https://raw.githubusercontent.com/SheldonNunes/Machine-Learning-with-Python/master/Wiki%20Resources/Supervised/KNeighbors_Boundaries.png)
 
-As the number of neighbors increases our model is simplified resulting in smoother boundaries between the two classifications
+As the number of neighbors increases our model is simplified resulting in smoother boundaries between the two classifications. For an interactive model of KNearestNeighbors check out [this site](http://vision.stanford.edu/teaching/cs231n-demos/knn/)
 
 This same process can be run on the KNeighbors Regression which behaves the same as previosuly but for non-discrete results.
 
