@@ -102,7 +102,33 @@ Ridge regression is also a linear model for regression, so the formula is the sa
 
 ## Lasso Regression
 
-An alternative to Ridge for regularizing liner regression is Lasso. As with ridge regression, using the lasso also restricts coefficients to be close to zero, but in a slightly different way. This means that some features are entirely ignored by the model. This can be seen as an automatic selection. Having some coefficients being zero can often make a model easier to interpret and can reveal the most important features of your model.
+An alternative to Ridge for regularising liner regression is Lasso. As with ridge regression, using the lasso also restricts coefficients to be close to zero, but in a slightly different way. This means that some features are entirely ignored by the model. This can be seen as an automatic selection. Having some coefficients being zero can often make a model easier to interpret and can reveal the most important features of your model.
+
+VISUALIZATION OF DIFFERENT ALPHA VALUES
+
+
+# Linear Models for Classification
+
+Linear models can be used for classification
+
+## Binary Classification using Linear Models
+
+In this case the value we get from a linear model algorithm (remember it behaves similar to a straight line equation) gets classified to one group if >0 and the other if <0
+
+EXAMPLE OF LINEAR MODEL
+
+These classification models have a parameter related to the strength of regularization 'C' (the amount we try to minimize the effect of individual features). The higher this value, the less regularization.
+
+
+# Decision Trees
+
+Decision trees are widely used models for classification and regression tasks. Essentially they learn a hierarchy of it/else questions, leading to a decision
+
+DECISION TREE EXAMPLE
+
+DECISION TREE PROGRESSION
+
+
 
 
 
