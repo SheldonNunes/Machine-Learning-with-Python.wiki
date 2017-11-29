@@ -4,6 +4,8 @@ Artificial Neural Networks are the biologically inspired simulations performed o
 
 Artificial Neural Networks, in general — is a biologically inspired network of artificial neurons configured to perform specific tasks.
 
+There are 4 main types of artificial neural network learning algorithms: supervised, unsupervised, reinforcement and deep learning.
+
 Artificial neural networks can be viewed as weighted directed graphs in which artificial neurons are nodes and directed edges with weights are connections between neuron outputs and neuron inputs.
 
 
